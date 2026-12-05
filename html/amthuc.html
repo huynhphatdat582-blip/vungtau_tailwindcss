@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vũng Tàu | Ẩm thực</title>
+    <link rel="stylesheet" href="../css/tailwind.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+
+  <body class="m-0 bg-[#f4f9fc] font-[Arial,sans-serif] leading-[1.6] text-[#17354a]">
+    <header class="sticky top-0 z-10 bg-white shadow-[0_2px_15px_rgba(0,0,0,0.1)]">
+      <div class="nav mx-auto flex min-h-[72px] max-w-[1200px] items-center justify-between px-6 py-3">
+        <a class="brand text-[26px] font-bold text-[#007fa5] no-underline" href="../index.html"> Vũng <span class="text-[#efaa45]">Tàu</span> </a>
+
+        <button
+          class="toggle hidden cursor-pointer rounded-lg border border-solid border-[#bbcdd5] bg-white text-2xl text-[#007fa5] px-[6px] py-[1px]"
+          aria-label="Mở hoặc đóng menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          ☰
+        </button>
+
+        <nav id="menu" class="flex gap-7">
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="../index.html">Trang chủ</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./gioithieu.html">Giới thiệu</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./diadiem.html">Địa điểm</a>
+          <a href="./amthuc.html" class="font-semibold no-underline hover:text-[#008eaf] active text-[#008eaf]" aria-current="page">
+            Ẩm thực
+          </a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./lienhe.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section mx-auto max-w-[1200px] scroll-mt-20 px-6 py-16">
+        <h2 class="mb-[10px] text-center text-[36px] font-bold">Ẩm thực Vũng Tàu</h2>
+
+        <p class="intro mx-auto mb-8 max-w-[700px] text-center text-[#637b89]">Khám phá hương vị đặc trưng của thành phố biển.</p>
+
+        <div class="content-grid places grid grid-cols-3 gap-6">
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/banhkhotbatam.png"
+              alt="Bánh khọt Bà Tám"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Bánh khọt Bà Tám</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover" src="../img/laucaduoi.png" alt="Lẩu cá đuối" loading="lazy" />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Lẩu cá đuối</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/banhcanhghe.png"
+              alt="Bánh canh ghẹ"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Bánh canh ghẹ</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/banhcanhlonghuong.png"
+              alt="Bánh canh Long Hương"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Bánh canh Long Hương</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/banhkepbonglan.png"
+              alt="Bánh kẹp bông lan"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Bánh kẹp bông lan</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/banhmisiumai.png"
+              alt="Bánh mì xíu mại"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Bánh mì xíu mại</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover"
+              src="../img/kembosaurieng.png"
+              alt="Kem bơ sầu riêng"
+              loading="lazy"
+            />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Kem bơ sầu riêng</h3>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <img class="block aspect-video w-full bg-[#153748] object-cover" src="../img/khoaitay.png" alt="Khoai tây" loading="lazy" />
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Khoai tây</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#10374b] px-5 py-[42px] text-center text-[#dcecf3]">
+      <h2 class="m-0 text-2xl font-bold text-white">Vũng Tàu</h2>
+      <p class="my-2">Hẹn gặp lại bạn tại thành phố biển xinh đẹp!</p>
+      <p class="my-2">© 2026 Vũng Tàu Travel</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
