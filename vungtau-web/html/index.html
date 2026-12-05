@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vũng Tàu | Trang chủ</title>
+    <link rel="stylesheet" href="../css/tailwind.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+
+  <body class="m-0 bg-[#f4f9fc] font-[Arial,sans-serif] leading-[1.6] text-[#17354a]">
+    <header class="sticky top-0 z-10 bg-white shadow-[0_2px_15px_rgba(0,0,0,0.1)]">
+      <div class="nav mx-auto flex min-h-[72px] max-w-[1200px] items-center justify-between px-6 py-3">
+        <a class="brand text-[26px] font-bold text-[#007fa5] no-underline" href="../index.html"> Vũng <span class="text-[#efaa45]">Tàu</span> </a>
+
+        <button
+          class="toggle hidden cursor-pointer rounded-lg border border-solid border-[#bbcdd5] bg-white text-2xl text-[#007fa5] px-[6px] py-[1px]"
+          aria-label="Mở hoặc đóng menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          ☰
+        </button>
+
+        <nav id="menu" class="flex gap-7">
+          <a href="../index.html" class="font-semibold no-underline hover:text-[#008eaf] active text-[#008eaf]">Trang chủ</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./gioithieu.html">Giới thiệu</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./diadiem.html">Địa điểm</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./amthuc.html">Ẩm thực</a>
+          <a class="font-semibold no-underline hover:text-[#008eaf] text-[#25465a]" href="./lienhe.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero relative flex min-h-[75vh] items-center justify-center overflow-hidden bg-[#125572] px-6 py-10 text-center text-white before:absolute before:inset-0 before:z-[1] before:bg-[rgba(0,25,40,0.5)] before:content-['']">
+        <video class="absolute inset-0 h-full w-full object-cover"
+          autoplay
+          muted
+          loop
+          playsinline
+          src="../video/gioi-thieu-vung-tau.mp4"
+        ></video>
+
+        <div class="hero-content relative z-[2] max-w-[830px]">
+          <div class="eyebrow text-sm font-bold uppercase tracking-[4px] text-[#ffe0a0]">Khám phá thành phố biển</div>
+
+          <h1 class="my-[15px] text-[64px] font-bold leading-[1.2]">
+            Chào mừng bạn đến với
+            <br />
+            <span class="text-[#ffdc91]">Vũng Tàu Xinh Đẹp</span>
+          </h1>
+
+          <p class="my-5 text-xl">
+            Tận hưởng biển xanh, những cung đường ven biển thơ mộng và hương vị
+            ẩm thực đặc sắc.
+          </p>
+
+          <a class="btn mt-3 inline-block rounded-[30px] bg-[#0089a9] px-[25px] py-3 font-bold text-white no-underline hover:bg-[#006d89]" href="#khampha">Khám phá ngay</a>
+        </div>
+      </section>
+
+      <section class="section mx-auto max-w-[1200px] scroll-mt-20 px-6 py-16" id="khampha">
+        <h2 class="mb-[10px] text-center text-[36px] font-bold">Hành Trình Khám Phá</h2>
+
+        <p class="intro mx-auto mb-8 max-w-[700px] text-center text-[#637b89]">Cảm nhận vẻ đẹp và hương vị của thành phố biển.</p>
+
+        <div class="content-grid grid grid-cols-2 gap-6">
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <video class="block aspect-video w-full bg-[#153748] object-cover"
+              controls
+              playsinline
+              preload="metadata"
+              src="../video/canh-dep-thien-nhien.mp4"
+            ></video>
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Cảnh Đẹp Thiên Nhiên</h3>
+              <p class="m-0 text-[#526b79]">
+                Chiêm ngưỡng núi non, biển xanh và những cảnh quan đầy ấn tượng.
+              </p>
+            </div>
+          </article>
+
+          <article class="card overflow-hidden rounded-2xl bg-white shadow-[0_8px_25px_rgba(20,59,80,0.08)] transition-transform duration-200 hover:-translate-y-1">
+            <video class="block aspect-video w-full bg-[#153748] object-cover"
+              controls
+              playsinline
+              preload="metadata"
+              src="../video/am-thuc-vung-tau.mp4"
+            ></video>
+
+            <div class="card-content p-[22px]">
+              <h3 class="mb-2 text-[22px] font-bold text-[#007e9f]">Văn Hóa Ẩm Thực</h3>
+              <p class="m-0 text-[#526b79]">Khám phá những món ngon đặc trưng của thành phố biển.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#10374b] px-5 py-[42px] text-center text-[#dcecf3]">
+      <h2 class="m-0 text-2xl font-bold text-white">Vũng Tàu</h2>
+      <p class="my-2">Hẹn gặp lại bạn tại thành phố biển xinh đẹp!</p>
+      <p class="my-2">© 2026 Vũng Tàu Travel</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
